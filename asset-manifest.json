@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/Webconference/static/css/main.5c1619cd.css",
+    "main.js": "/Webconference/static/js/main.0d073900.js",
+    "static/js/488.dcdbe1d9.chunk.js": "/Webconference/static/js/488.dcdbe1d9.chunk.js",
+    "static/media/nexus-logoh.png": "/Webconference/static/media/nexus-logoh.df37ba55895ef68cd60d.png",
+    "static/media/dr_sc.jpg": "/Webconference/static/media/dr_sc.8100d81ac09a8418046f.jpg",
+    "index.html": "/Webconference/index.html",
+    "main.5c1619cd.css.map": "/Webconference/static/css/main.5c1619cd.css.map",
+    "main.0d073900.js.map": "/Webconference/static/js/main.0d073900.js.map",
+    "488.dcdbe1d9.chunk.js.map": "/Webconference/static/js/488.dcdbe1d9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5c1619cd.css",
+    "static/js/main.0d073900.js"
+  ]
+}
